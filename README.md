@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=mateusb-ramos.mateusb-ramos&"  />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=mateusramosb8-ship-it.mateusramosb8-ship-it&"  />
 </div>
 
 ###
@@ -15,18 +15,18 @@
 
 ###
 
-<p align="left">I'm Mateus Borba from Joinville/SC Brazil<br>- 📚 I’m studying Systems Development at Escola SESI SENAI de Referência as a senior.<br>- ⚡I'm currently learning Web Development <br>- ⏰ In my free time I like to play basketball and spend some time with my family</p>
+<p align="left">I'm Mateus Borba from Joinville, Santa Catarina, Brazil.<br>- 📚 My background is in Systems Development at SESI SENAI Joinville.<br>- ⚡ I enjoy building software, automations and digital products that solve real problems.<br>- 🚀 I'm currently developing OptoHora, an online scheduling platform for optometry clinics.<br>- ⏰ In my free time, I like to play basketball and spend time with my family.</p>
 
 ###
 <div align="left">
-  <a href="https://www.linkedin.com/in/mateus-ramos" target="_blank">
+  <a href="https://www.linkedin.com/in/mateus-ramos-5285113a0" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
   </a>
-  <a href="@bborbab" target="_blank">
+  <a href="https://www.instagram.com/bborbab/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
   </a>
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/visualstudio/default.svg" width="52" height="40" alt="visualstudio logo"  />
-  <a href="mateusramosb8@gmail.com" target="_blank">
+  <a href="mailto:mateusramosb8@gmail.com" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
   </a>
 </div>
@@ -54,6 +54,17 @@
 ###
 
 ###
+<h3 align="left">📌 Featured Projects</h3>
+
+<div align="left">
+
+- [**OptoHora**](https://github.com/mateusramosb8-ship-it/agendamento_optometria) — Online appointment scheduling platform for optometry clinics.
+- [**Ótica Pupila Website**](https://github.com/oticapupilavendas-boop/site_pupila) — Responsive institutional website for an optical store in Joinville.
+
+</div>
+
+###
+
 <h6 align="center">You have no enemies - Vinland Saga</h6>
 
 <div align="center">
