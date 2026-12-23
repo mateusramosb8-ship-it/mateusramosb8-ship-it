@@ -26,7 +26,7 @@ Currently developing **OptoHora**, an online scheduling platform for optometry c
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 📌 Featured Project
+## 📌 Featured Projects
 
 <table>
   <tr>
@@ -37,6 +37,16 @@ Currently developing **OptoHora**, an online scheduling platform for optometry c
       Online appointment scheduling for optometry clinics, built for patients and clinic teams.
       <br/><br/>
       <a href="https://github.com/mateusramosb8-ship-it/agendamento_optometria">View the project showcase ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <strong><a href="https://github.com/oticapupilavendas-boop/site_pupila">Ótica Pupila Website</a></strong>
+      &nbsp; <img src="https://img.shields.io/badge/status-published-0A4A8F" alt="Published" />
+      <br/><br/>
+      Responsive institutional website for an optical store in Joinville, Brazil, featuring product categories, services, brands and contact information.
+      <br/><br/>
+      <a href="https://github.com/oticapupilavendas-boop/site_pupila">View project repository ↗</a>
     </td>
   </tr>
 </table>
